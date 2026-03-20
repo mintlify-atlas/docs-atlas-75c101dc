@@ -1,0 +1,138 @@
+{
+  "projectType": "saas",
+  "projectName": "Code Canvas Complete",
+  "projectDescription": "A browser-based coding workspace with an integrated AI assistant, multi-file editing, workflow automation, package management, and BYOK model routing — deployable on Vercel, Koyeb, Replit, or Lovable.",
+  "theme": "palm",
+  "primaryColor": "#4595db",
+  "lightColor": "#5ebf9e",
+  "darkColor": "#0494dc",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "configuration"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/code-editor",
+              "features/ai-assistant",
+              "features/terminal",
+              "features/git-integration",
+              "features/workflows",
+              "features/package-manager",
+              "features/theming"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "features/webcontainers",
+              "features/arduino",
+              "features/scratch",
+              "features/media-generation",
+              "features/collaboration",
+              "features/project-publishing"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/vercel",
+              "deployment/koyeb",
+              "deployment/replit",
+              "deployment/lovable",
+              "deployment/supabase-edge-functions"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/supabase",
+              "integrations/byok-providers",
+              "integrations/mcp-skills"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "AI Assistant",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "ai/overview",
+              "ai/interactive-widgets"
+            ]
+          },
+          {
+            "group": "Tool Reference",
+            "pages": [
+              "ai/tools/code-tools",
+              "ai/tools/workflow-tools",
+              "ai/tools/git-tools",
+              "ai/tools/media-tools",
+              "ai/tools/project-tools"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Edge Functions",
+            "pages": [
+              "api/ai-chat",
+              "api/execute-code",
+              "api/generate-image",
+              "api/generate-music",
+              "api/generate-3d",
+              "api/compile-arduino",
+              "api/github-proxy",
+              "api/validate-api-key"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Browser-based IDE with multi-file editing and syntax highlighting",
+    "Integrated AI assistant with 35+ tool/function actions",
+    "WebContainer-powered in-browser Node.js terminal",
+    "Git integration (init, commit, branch, import from GitHub/GitLab)",
+    "Workflow automation with manual, on-save, and on-commit triggers",
+    "BYOK support for OpenAI, Anthropic, Gemini, Perplexity, DeepSeek, xAI, Cohere, OpenRouter",
+    "Arduino breadboard simulator and code uploader",
+    "Scratch visual programming integration",
+    "Media generation (image, audio, 3D) via Supabase Edge Functions",
+    "Project publishing to custom subdomains",
+    "Real-time collaboration notifications",
+    "Theme library with custom theme creator",
+    "Interactive AI chat widgets (calculators, timers, color pickers, etc.)"
+  ],
+  "publicApiSurface": [
+    "POST /functions/v1/ai-chat — stream AI responses with tool calls",
+    "POST /functions/v1/execute-code — run code in Wandbox or container runner",
+    "POST /functions/v1/generate-image — generate images from a prompt",
+    "POST /functions/v1/generate-music — generate audio from a prompt",
+    "POST /functions/v1/generate-3d — generate 3D assets",
+    "POST /functions/v1/compile-arduino — compile Arduino sketches",
+    "POST /functions/v1/github-proxy — proxied GitHub API requests",
+    "POST /functions/v1/validate-api-key — validate a BYOK provider API key",
+    "POST /functions/v1/fetch-ai-skills — fetch MCP/AI skill definitions",
+    "POST /functions/v1/manage-env-secrets — manage project environment secrets",
+    "ToolName union type (analyze_code | suggest_fix | apply_code | ...)",
+    "AgentMessage / AgentStep / ToolCall interfaces",
+    "FileNode / Tab / Workflow / GitState IDE types",
+    "ChatWidgetType union (color_picker | calculator | pomodoro | ...)"
+  ]
+}
